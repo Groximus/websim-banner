@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  background: #fafafa;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Ensure banner fits well on mobile without scroll */
+html,
+body {
+  height: 100%;
+}
+
+#banner-comu {
+  max-width: 100%;
+}
+
